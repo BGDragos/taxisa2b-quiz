@@ -150,9 +150,10 @@ img{
 }
 
 .results {
-    margin: 5px auto;
-    width: 60%;
+    margin: 0.5rem auto 1rem;
+    width: 100%;
     font-size: 1.2rem;
+    text-align: center;
 }
 
 #marked {
@@ -166,8 +167,10 @@ img{
 }
 
 .answered {
-    display: inline-block;
-    padding: 40px;
+    display: block;
+    margin: 0;
+    padding: 0.4rem 0;
+    text-align: center;
 }
 
 hr{
@@ -385,68 +388,61 @@ footer h3 {
     
    }
 
-   @media only screen and (min-width: 320px) {
+/* Keep the photo and the buttons inside the white card. */
+#check-dublin {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    width: min(920px, calc(100% - 2rem));
+    height: auto;
+    max-width: 100%;
+    padding: 1.25rem;
+    box-sizing: border-box;
+    overflow: hidden;
+}
 
+img.city {
+    width: 48%;
+    max-width: 48%;
+    height: auto;
+    max-height: 420px;
+    object-fit: cover;
+}
+
+#check-dublin .name {
+    width: 48%;
+    min-width: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-content: center;
+    gap: 0.75rem;
+}
+
+.guess-option {
+    min-width: 0;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    box-sizing: border-box;
+    text-align: center;
+    white-space: normal;
+}
+
+@media screen and (max-width: 800px) {
     #check-dublin {
-        display: flex;
-        background-color: white;
-        height: auto;
-        width: auto;
-        margin: auto;
-        margin-top: 60px;
-        margin-bottom: 50px;
-        border-radius: 10px;
-        padding: 40px;
+        flex-direction: column;
     }
-    
-    #thankyou {
-        display: none;
-        background-color: black;
-        height: auto;
-        width: auto;
-        margin: auto;
-        margin-top: 60px;
-        margin-bottom: 50px;
-        border-radius: 10px;
-        padding: 40px;
+
+    img.city,
+    #check-dublin .name {
+        width: 100%;
+        max-width: 100%;
     }
-       
-    .name{
-        right: 60px;
-        align-items: center;
-        display: grid;
+}
+
+@media screen and (max-width: 560px) {
+    #check-dublin .name {
+        grid-template-columns: 1fr;
     }
-    
-    .city{
-        width: 70%
-    }
-    
-    .guess-option {
-        background-color: #00B8E6;
-        color: white;
-        border: double;
-        padding: 8px;
-        font-size: 20px;
-        display: block;
-        margin: 20px;
-        margin-bottom: 5px;
-        min-width: 120px;
-        box-shadow: 1px 2px 3px rgba(0, 0, 0, 0.3);
-        cursor: pointer;
-    }
-    
-    .restart {
-        background-color: #00B8E6;
-        color: white;
-        border: double;
-        padding: 8px;
-        font-size: 20px;
-        display: block;
-        margin: 20px;
-        margin-bottom: 5px;
-        min-width: 120px;
-        box-shadow: 1px 2px 3px rgba(0, 0, 0, 0.3);
-        cursor: pointer;
-    }
-       
 }

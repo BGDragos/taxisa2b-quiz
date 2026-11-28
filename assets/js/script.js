@@ -4,7 +4,7 @@ let locationKnow = [
   {
     name: "Dublin Airport",
     image: "assets/images/dub.jpg",
-    location: [" Dublin Southside", "Dublin Centre", "Dublin Airport", "Dublin West"],
+    location: ["Dublin Southside", "Dublin Centre", "Dublin Airport", "Dublin West"],
   },
   {
     name: "Glasnevin Cemetery",
@@ -68,33 +68,16 @@ let indice = 0;
 let road = 0;
 
   function whichImg() {
-    if (locationKnow.length == indice)   
-    {
-       let isReset = confirm('Quiz finished, you scored ' + document.getElementById("marked").innerText+' out of ' + locationKnow.length +' questions.\n Do you want to try again?'); 
-        console.log(isReset);
-        if(isReset)
-        {
-            indice = 0;
-            road = 0;
-            document.getElementById("marked").innerText = 0;
-            document.getElementById("un-marked").innerText = 0;
-            /*let elemthankyou = document.getElementById("thankyou");
-            elemthankyou.style.display = "none"; 
-            let elemtour = document.getElementById("tour");
-            elemtour.style.display = "flex";
-            let results = document.getElementById("results");
-            results.style.display = "flex"; */    
-            //location.reload();
-        }
-        else
-        {            
-            let elemthankyou = document.getElementById("thankyou"); 
-            elemthankyou.style.display = "flex";  
-            let elemtour = document.getElementById("tour");
-            elemtour.style.display = "none";   
-            let results = document.getElementById("results");
-            results.style.display = "none";            
-        }
+    if (locationKnow.length == indice) {
+        let correct = document.getElementById("marked").innerText.trim();
+        let wrong = document.getElementById("un-marked").innerText.trim();
+        document.getElementById("tour").style.display = "none";
+        document.getElementById("results").style.display = "block";
+        document.getElementById("thankyou").style.display = "flex";
+        document.getElementById("thankyoumsg").textContent =
+            "You scored " + correct + " out of " + locationKnow.length +
+            ". Incorrect answers: " + wrong + ".";
+        return;
     }
     let city = locationKnow[indice];
     let image = document.getElementById("dublin-image-center");

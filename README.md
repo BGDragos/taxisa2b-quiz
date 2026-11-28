@@ -2,158 +2,153 @@
 
 # TaxisA2B Quiz
 
-![FavIcon](/assets/images/fav.png)
-- Our logo is clearly for anyone who searching for taxi service, doesn't matter how many tabs are opened in any browser our favicon it's still lighting.
-- For this favicon we used our logo and mixed with some research on [W3Schools](https://www.w3schools.com/), I made <b>TAXISA2B QUIZ</b> looking great.
+![Favicon](/assets/images/fav.png)
+- The logo is easy to recognise if you are looking for a taxi, and the favicon stays visible no matter how many tabs are open.
+- I made the favicon from our logo, with a little help from [W3Schools](https://www.w3schools.com/), so the <b>TaxisA2B Quiz</b> is easy to spot.
 
-Established in 2018 by me owner and registered person at CRO / 654230, person who developed this small Quiz just for fun, purpose of this game is to involve our clients in exploring much better the trip.
-I, owner of TaxisA2B shared accuarte pictures snipped from <b>Google Maps</b>.
+Established in 2018 by me, the owner and the person registered at the CRO (654230). I built this small quiz for fun. The idea is to get our clients to look more closely at the trip.
+I, the owner of TaxisA2B, used photos taken from <b>Google Maps</b>.
 
-![Responsice Mockup](assets/images/mockup.png)
+![Responsive mockup](assets/images/mockup.png)
 
-## TAXISA2B HOME PAGE 
+## TaxisA2B home page
 
-This <u><i><b>TAXI QUIZ</b></i></u> is built just for amusement and for check with our clients if they paid attention to our driver explanations, along the tour.
+This <u><i><b>taxi quiz</b></i></u> is for amusement, and to see whether our clients were listening when the driver explained the sights along the tour.
 
-### <ins>TaxisA2B Header Includes </ins>
+### <ins>Header</ins>
 
-- __Navigation | Refresh Title__
+- __Title, which also refreshes the page__
 
-  - From Left > Right is the title <h1>TaxisA2B Quiz</h1> Where any user can refresh the game, to try beating his score.
+  - On the left is the title <h1>TaxisA2B Quiz</h1>. Clicking it reloads the game, so you can try to beat your score.
 
-  - Top > Left Corner of the page is name of registered company TAXISA2B that showing a small icon snipped from [FontAwesome](https://fontawesome.com/icons)
+  - The company name, TaxisA2B, sits with a small icon from [Font Awesome](https://fontawesome.com/icons).
 
-![Nav Bar](assets/images/taxisa2bquiz.png)
+![Header](assets/images/taxisa2bquiz.png)
 
-### <ins>Presentation of TaxisA2B Quiz</ins>
+### <ins>The quiz</ins>
 
-#### <ins>CHECK YOUR TOUR TRIP</ins>
+#### <ins>Check your tour</ins>
 
-  - This area is <i>GAME AREA</i> that including some of the pictures with <i>4(four)</i> options to answer, those questions are most important attraction in <b>Dublin</b>.
-  - This quiz area offering 10 questions.
-  - Each answer is changing the color of the <b>Game Area</b>, RED COLOR for wrong and GREEN COLOR for good.
-  - Under the <b>Game Area</b> each user can check the answer, if is good or wrong.
-  - After each answer user can se also see popping up an alert notifying RIGHT or WRONG.
- 
+  - This is the <i>game area</i>. It shows a photo and four answers. The questions are about well-known places in <b>Dublin</b>.
+  - There are 10 questions.
+  - Each answer changes the colour of the <b>game area</b>: red for a wrong answer, green for a right one.
+  - Under the <b>game area</b> you can see how many answers were right and how many were wrong.
+  - After each answer, an alert says whether it was right or wrong.
 
-![Taxi Presentation](assets/images/game.png)
-
+![Quiz](assets/images/game.png)
 
 ### <ins>Footer</ins>
 
-  - The footer section includes links to the relevant social media sites for TaxisA2B. The links will open to a new tab to allow easy navigation for the user.
+  - The footer has links to the TaxisA2B social pages. Each link opens in a new tab.
 
-  - Footer contain large view of links and all the links used for this section are the real one.
+  - The links are shown large, and they are the real ones.
 
-  - Footer is exactly the same in any TAXISA2B page offered by me.
-  
+  - The footer matches the other TaxisA2B pages.
+
 ![Footer](assets/images/footer.png)
 
-### This Quizz page was tested in LightHouse
+### This quiz page in Lighthouse
 
-  - This page was tested in LightHouse before uploading all the elements. 
-  - All the errors occurred during the tests has been resolved using Developer Tools.
-  - For my experience I am happy with the performance offered to this small quiz page.
+  - I tested the page in Lighthouse before uploading everything.
+  - I fixed the errors that came up, using the developer tools.
+  - For a small quiz, I was happy with the result.
 
-![LightHouse](assets/images/lighthouse.png)
+![Lighthouse](assets/images/lighthouse.png)
 
-## Features Left to Implement
+## Features left to add
 
-- Music for wrong or good answers.
-- Button automatically to book tickets after client finish the game.
-- Many selections of the game (hearing short description and after description to appear the buttons).
-- Music that client can choose to hear during the game.
- 
+- Sounds for right and wrong answers.
+- A button that offers a booking when the game ends.
+- More ways to play, such as a short description before the buttons appear.
+- Music the player can choose during the game.
+
 ## Credits
 
-- I started this project in 05/11/2022 and I have been working for many hours, maybe is something small not very attractive and for professionals is very basic and easy, but I really like how resonding and I accomplished 90% from what I planned befor starting ideea.
-- I used header and footer snippet from my first project, that project it was also my work, and now I tried to keep the same style, because at the end of the cours, I want an operational <i>Full Project</i> that I planed.
-- I started learning and writing code after I have been enrolled with <b>Code Institute</b> and this is my second project where I spent many hours and is mainly by scratch, of course after research and maybe using similar syntaxes offered by training team along the section.
-- I watched youtube to understand de syntax and I can confirm that still need to return back to Javascript section just to dig deep.
-- Today 09/11/2022 I writing this <i>README.md</i> and I am proud with my work.
+- I started this project on 05/11/2022 and spent many hours on it. It is small, and for a professional it is basic, but I like how it responds, and I managed about 90% of what I had planned before I started.
+- I reused the header and footer from my first project, which was also my own work. I kept the same style so that, by the end of the course, I would have one working <i>full project</i>.
+- I started learning to code after I enrolled with <b>Code Institute</b>. This is my second project. I wrote most of it from scratch, after research, and I used some patterns from the training.
+- I watched YouTube to understand the syntax, and I still need to go back over the JavaScript section.
+- On 09/11/2022 I wrote this <i>README.md</i>, and I was proud of the work.
 
 ### Content
 
-- I am 100% sure that my work is not accurate and can be improved but I checked watching again videos presented by mentors and I am going to dig deep to understand more.
-- I used copy-paste during the project just for snipping some helpful content mentioned below:
-- Copied some of the function from JavaScript content presented by <b>[Code Institute](https://codeinstitute.net/)</b>
+- I know the work can still be improved. I watched the mentor videos again, and I want to understand more.
+- I only copied and pasted the helpful pieces listed below.
+- I copied some functions from the JavaScript lessons at <b>[Code Institute](https://codeinstitute.net/)</b>.
 
-    - [FontAwesome](https://fontawesome.com/icons)
-    - [Code Institut](https://codeinstitute.net/)
+    - [Font Awesome](https://fontawesome.com/icons)
+    - [Code Institute](https://codeinstitute.net/)
     - [Google Fonts](https://fonts.google.com/)
     - [Am I Responsive](https://ui.dev/amiresponsive)
     - [YouTube](https://www.youtube.com/watch?v=1yS-JV4fWqY)
-    - [TaxisA2B Project](https://bgdragos.github.io/taxisa2b/). This project it was developed by me the owner and I used some of the code from header and footer.
- 
- - I've looked after to understand much better the way how code is working using the link below:
- 
+    - [TaxisA2B project](https://bgdragos.github.io/taxisa2b/). I built that site as well, and I reused some of the header and footer code.
+
+ - I used the links below to understand how the code works:
+
     - [W3Schools](https://www.w3schools.com/)
     - [JSHint](https://jshint.com/)
 
-  - I got all the majorities of ideas from [Code Institute](https://codeinstitute.net/) and <b><i>W3Schools</i></b> but I applied much more modifications and different meanings.
+  - Most of the ideas came from [Code Institute](https://codeinstitute.net/) and <b><i>W3Schools</i></b>. I changed them and gave them a different meaning.
 
 ### Media
 
-  - I found during the coding of this project lots of issues for operationality of each picture and  how to make functions from javascript responding to the media that I used. Now I am happy how everything's looking.
-  
-  - All the pictures used in this <i>TAXISA2B QUIZ</i> are captured using the basic screenshot while I used <b><i>Google Map View</i></b> 
+  - While I was building the quiz I had trouble getting each photo to work, and getting the JavaScript to respond to those photos. I am happier with how it looks now.
 
-  - Template for this <i>README.md</i> is [Code Institute](https://codeinstitute.net/) property, I developer for this project, I am using only for presentation and I changed the content only for learning purpose.
-  - Text was written by me, person who developed this <i>QUIZ</i> no copy-paste taken from different sources.
+  - The photos in this <i>TaxisA2B Quiz</i> are screenshots I took in <b><i>Google Maps</i></b>.
 
-### <i> Validator Testing</i>
+  - The template for this <i>README.md</i> belongs to [Code Institute](https://codeinstitute.net/). I am using it only to present the project, and I changed the words for learning.
+  - I wrote the text myself. I did not copy it from somewhere else.
+
+### <i>Validator testing</i>
 
 - HTML
-  - I could found minor errors for mistyping or adding to many open tags or forgetting to close tags [W3C validator](https://validator.w3.org/nu/?doc=https%3A%2F%2Fbgdragos.github.io%2Ftaxisa2b-quiz%2F)
+  - I found small errors: mistyped words, too many opening tags, or a tag I forgot to close. [W3C validator](https://validator.w3.org/nu/?doc=https%3A%2F%2Fbgdragos.github.io%2Ftaxisa2b-quiz%2F)
 
-  - After careful look I fixed all of them and now performances are above 90%.
+  - After another look I fixed them, and the scores are above 90%.
 
   ![W3C HTML](assets/images/w3chtml.png)
 
 - CSS
-  - I could found minor errors for mistyping or adding to many open tags, double writing the code for some of <b>id</b> , <b>class</b> or forgetting to close tags [(Jigsaw) validator](https://jigsaw.w3.org/css-validator/validator?uri=https%3A%2F%2Fbgdragos.github.io%2Ftaxisa2b-quiz%2F&profile=css3svg&usermedium=all&warning=1&vextwarning=&lang=en))
+  - I found small errors, including rules written twice for an <b>id</b> or a <b>class</b>, and tags I forgot to close. [(Jigsaw) validator](https://jigsaw.w3.org/css-validator/validator?uri=https%3A%2F%2Fbgdragos.github.io%2Ftaxisa2b-quiz%2F&profile=css3svg&usermedium=all&warning=1&vextwarning=&lang=en)
 
-  - After careful look I fixed all of them and now the CSS file is not presenting any error.
+  - After another look, the CSS file no longer shows those errors.
 
   ![W3C CSS](assets/images/w3ccss.png)
 
 - JavaScript
-  - I could found minor errors for forgeting to call some of the functions or mistyping <b>"; - colons"</b> [(JSHint) tool](https://jshint.com/)
+  - JSHint found small mistakes, such as a forgotten function call or a mistyped character. [(JSHint)](https://jshint.com/)
 
-  - After careful look I fixed almost all of them, one function <i><b>clickIt();</b></i> is not used/called because that's make my quiz running badly and I don't know how to call silent.
+  - I fixed the ones that were stopping the quiz. The last question used to throw <i>Cannot read properties of undefined (reading 'image')</i> because the code kept going after the questions had run out. That stop is now in place, so the quiz ends on the score instead of crashing.
 
 
-### <i>Unfixed Bugs</i>
+### <i>Bugs</i>
 
-- My JavaScript code if're running in <i>Developer Tool</i> not presenting any error, but after all the function are called and last question is answered and the Quiz functions ending, I can see the following: <i><b> Uncaught TypeError: Cannot read properties of undefined (reading 'image') </b></i>
- / Some of the notions probably will become easier until the end of the course because <b>Python</b> is quite similar.
-  - After careful checking on internet I could see very experienced developers with same error as well.
-  - That's why I feel confident that's not major.
- - My Quiz developed with help from the course offered by <b>Code Institute</b> not presenting any other error and game area running smoothly I believe.
+- The quiz used to crash on the last answer. That is fixed: you get your score, and you can play again or see the thank-you message.
+- A stylesheet rule for screens wider than 320px was overriding the desktop layout, so the game area looked like the phone layout on a large screen. That rule is gone.
+- The rest of the game runs as it did in the [Code Institute](https://codeinstitute.net/) course.
 
 ## Testing
 
-- Using the Lighthouse offered by browser in DevTool, I fixed viewings in different screen sizes.
+- I used Lighthouse in the browser DevTools and fixed how the page looked at different sizes.
 
-- Markup Validation Service for HTML
+- HTML was checked with the Markup Validation Service.
 
-- CSS Validation Service.
+- CSS was checked with the CSS Validation Service.
 
-- Using JSHint I discoverd some of the mistyping syntax.
+- JSHint caught some mistyped syntax.
 
-- For applying all the changes in <b>Gitpod</b> and check how website responding, I used the server online mentioned by [Code Institute](https://codeinstitute.net/) <i>python3 -m http.server.</i>
+- To see the changes in <b>Gitpod</b>, I used the server from the [Code Institute](https://codeinstitute.net/) course: <i>python3 -m http.server</i>.
 
 ## Deployment
 
-- After finishing my project I followed cople of easy stepts:
-  - I added any page or modified page to git (<b>git add .</b>)
-  - I committed any Update followed by relevant information (<b>git commit -m "...relevant message..."</b>)
-  - I pushed all the work to <i>GitHub</i> using (<b>git push</b>)
-  - After we see our site available in <i>GitHub Website</i>
-       - We are looking for our repositories
-       - We go in last pushed project
-       - Selecting <i>Settings > Pages > Source > Build and deployment</i>
-       - From selected <i>Build and deployment > Deploy from a branch</i> 
-       - Under selection <i>Deploy from a branch</i> select from the box <i>main</i> or depending any profile, I have listed only <i>main</i>
-       - After selection <i>main</i> + <i>/root</i> + <i>save</i>
-       - We're waiting few minutes to create the website page and after proceed to submit our the project.
+- When the project was finished I followed a few simple steps:
+  - I added each new or changed page to git (<b>git add .</b>)
+  - I committed the update with a short message (<b>git commit -m "...relevant message..."</b>)
+  - I pushed the work to <i>GitHub</i> (<b>git push</b>)
+  - Once the site was on <i>GitHub</i>:
+       - Open the repository
+       - Go to the project you just pushed
+       - Choose <i>Settings > Pages > Source > Build and deployment</i>
+       - Under <i>Build and deployment</i>, choose <i>Deploy from a branch</i>
+       - Choose <i>main</i> (that is the only branch I have) and <i>/root</i>, then save
+       - Wait a few minutes for the page to be created, then submit the project.
